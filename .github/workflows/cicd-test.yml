@@ -22,7 +22,7 @@ jobs:
       - name: Test cases
         run: echo "Running the test cases"
   deploy:
-    needs: [build,test]
+    needs: [test]
     runs-on: ubuntu-latest
     steps:
       - name: Deploy code
