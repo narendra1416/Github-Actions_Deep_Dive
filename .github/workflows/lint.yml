@@ -1,0 +1,26 @@
+# What is the goal of your workflow
+# Whenever someone changes the python code, the linter will check if the syntax, format, identation is correct or not.
+
+name: Auto Lint
+
+on:
+  push:
+    branches: [ main ]
+    paths: 
+      - '**.py'
+  pull_request:
+    branches: [ main ]
+    paths: 
+      - '**.py'
+
+jobs:
+    code:  
+        runs-on: ubuntu-latest
+        # This step will automatically clone the code in your repository so that the workflow can access it.
+        steps:
+        - name: Checkout/Clone code
+          uses: actions/checkout@v4
+
+        - name: Install Linter
+          run: pip install ruff
+          
