@@ -1,0 +1,19 @@
+# Workflow (Should have name)
+# Job (Should be inside the workflow)
+# Steps (Should be inside the Job)
+# Actions (Should be inside the steps)
+
+name: newdawn
+on: 
+  workflow_dispatch: 
+jobs:
+  newdawn-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Team project
+        run: echo "This project is belongs to newdawn team"
+
+
+
+
+
