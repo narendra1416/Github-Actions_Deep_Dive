@@ -31,5 +31,9 @@ jobs:
         - name: Check the files for linting 
           run: ruff check . 
 
-
+        - name: Set up Python
+          uses: actions/setup-python@v7
+          with:
+            python-version: '3.13' # Change to your desired version (e.g., '3.11', '3.12')
+            cache: 'pip'           # Optional: caches pip dependencies for faster runs
           
